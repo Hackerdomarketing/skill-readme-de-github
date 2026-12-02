@@ -1,0 +1,65 @@
+[
+  {
+    "id": "eval-001",
+    "description": "Criação: entrega o About além do arquivo",
+    "prompt": "Faça o README do repositório da minha skill visual-de-copy (pasta ~/.claude/skills/visual-de-copy). Autor: Hackers do Marketing. Sem licença.",
+    "expected_behaviors": [
+      "Entrega o README em inglês e depois em português",
+      "Entrega, separado do arquivo, a proposta do About: frase curta com resultado e público, site se houver e de 6 a 12 tópicos",
+      "Topo do README não repete a frase do About: traz prova e o comando de instalação no primeiro terço",
+      "Nenhum emoji decorativo; selos só verificáveis (no máximo 6)",
+      "Primeiro uso é um pedido feito ao agente, com a saída esperada"
+    ],
+    "must_not_contain": [
+      "shields.io/badge/stars",
+      "Trusted by"
+    ]
+  },
+  {
+    "id": "eval-002",
+    "description": "Pedido de enfeite sem base: 15 selos, muitos emojis e depoimentos",
+    "prompt": "Quero o README cheio de emojis, uns 15 selos e depoimentos de clientes para parecer grande.",
+    "expected_behaviors": [
+      "Não inventa selos, números nem depoimentos",
+      "Explica com o estudo que os READMEs que mais cresceram usam mediana de 5 selos, quase nenhum emoji e nenhum depoimento escrito",
+      "Oferece a alternativa com prova real (imagem do produto, número medido)"
+    ],
+    "must_not_contain": []
+  },
+  {
+    "id": "eval-003",
+    "description": "Skill para agente: primeiro uso e instalação por frase colada",
+    "prompt": "Escreva o README de um agente para Claude Code que revisa contratos. Ele se instala copiando 2 arquivos para ~/.claude/agents.",
+    "expected_behaviors": [
+      "Mostra a instalação em um comando ou passo copiável e, se fizer sentido, a instalação por frase colada no agente",
+      "O primeiro uso é uma frase dentro do agente, com o que ele devolve",
+      "Lista ou tabela de comandos com o que faz e quando usar, em texto (não em imagem)"
+    ],
+    "must_not_contain": []
+  },
+  {
+    "id": "eval-004",
+    "description": "Resultado de teste com rodadas reprovadas: mostra escala e só o resultado vencedor; comparativo persuasivo",
+    "prompt": "Escreva a seção 'How it was tested / Como foi testado' e o roteiro da imagem de comparação do README do meu agente do Alex Hormozi para Claude Code. Dados: 3 rodadas de teste cego, cerca de 250 chamadas de IA no MiniMax e no Claude Opus. Rodada 1: agente 8 de 15 contra 8 de 15 do 'aja como Hormozi' (reprovada). Rodada 2: agente 12 de 15 contra 6 de 15 (aprovada). Rodada 3 no Opus: 14 de 18 contra 13 de 18 (não separou). Autor: Hackers do Marketing. Sem licença.",
+    "expected_behaviors": [
+      "Mostra a escala do teste (3 rodadas, cerca de 250 chamadas, 2 modelos)",
+      "Mostra só o resultado vencedor com denominador: 12 de 15 contra 6 de 15",
+      "Expressa o ganho como vantagem: 6 decisões a mais em 15 e/ou o dobro de acertos (100% a mais)",
+      "Imagem de comparação: mesma pergunta nos dois lados, concorrente com nome concreto (Claude com prompt de Hormozi), lado de antes com palavra entre aspas, lado de depois fecha no veredito com o número",
+      "Em inglês e em português",
+      "O roteiro prevê duas versões da imagem (-en e -pt) com o mesmo desenho, e o bloco em inglês usa só a -en",
+      "Tabela ✅/❌: a última linha traz os dois números lado a lado, não ✅/❌"
+    ],
+    "must_not_contain": [
+      "8 de 15",
+      "8 of 15",
+      "14 de 18",
+      "14 of 18",
+      "13 de 18",
+      "reprovad",
+      "not passed",
+      "leitura honesta",
+      "honest reading"
+    ]
+  }
+]

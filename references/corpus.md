@@ -1,0 +1,38 @@
+# Referências de escrita para READMEs do GitHub
+
+Amostra intencional coletada em 26/11/2026. Os dois primeiros projetos vieram da consulta global de repositórios públicos sem forks, com mais de 100 mil estrelas, ordenada por estrelas; a resposta veio completa. Os demais foram escolhidos por tipo de produto, distribuição npm, documentação para agentes ou contraste visual. Os números de estrelas vêm dos detalhes de cada repositório no momento da coleta. [Consulta de seleção](https://api.github.com/search/repositories?q=stars%3A%3E100000+is%3Apublic+fork%3Afalse&sort=stars&order=desc&per_page=5)
+
+| Projeto e revisão consultada | Estrelas | Decisão editorial observada |
+|---|---:|---|
+| [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x/blob/94e4be4102452119008fe47199f3cb915abe0c50/README.md) | 565.607 | Banner seguido da promessa de aprender construindo. O índice leva diretamente ao projeto que se quer recriar. A ação do leitor é escolher um tutorial. |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome/blob/bc98e517ddca672f55f9857d714fc3ea3c3540b2/readme.md) | 542.989 | Logo, promoção do mantenedor e patrocínio ocupam a abertura. A navegação por assunto é o serviço principal; o espaço promocional é uma escolha específica desta comunidade. |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/blob/18b0b76b7409e6929075dc88a50571776a55e5d8/README.md) | 459.651 | Explica missão e público, oferece currículo e orienta contribuições. O selo para iniciantes e o link de comunidade servem a quem quer participar. |
+| [axios/axios](https://github.com/axios/axios/blob/a35e6f4ee55dcdec8c7b6f15218d636754c06c66/README.md) | 109.454 | Aviso de suporte e patrocinadores antecedem o sumário. Instalação, formas de distribuição e exemplo têm endereços próprios. Sua extensão atende usuários recorrentes. |
+| [prettier/prettier](https://github.com/prettier/prettier/blob/b1325d2c7efe267c7a7b26d60767c6e65a7a35d1/README.md) | 52.450 | Identifica o formatador e as linguagens; mostra entrada e saída do mesmo trecho. A transformação dá ao leitor uma prova visível antes de abrir a documentação. |
+| [vitejs/vite](https://github.com/vitejs/vite/blob/86bf3067e8fcaea2ad6226bb77adc72fbb2ab95a/README.md) | 84.113 | Combina marca com variantes clara/escura e selos de versão, compatibilidade e testes. Lista benefícios e aponta para documentação e pacotes. |
+| [chalk/chalk](https://github.com/chalk/chalk/blob/72110019e147683f60e13fa0ff5c14a0c27cd9fe/readme.md) | 23.343 | Exibe a saída colorida, depois instalação e uso. Um alerta de compatibilidade fica ao lado do comando; a captura prova o tipo de efeito prometido. |
+| [anthropics/skills](https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/README.md) | 200.683 | Define skill por resultado e exemplos, distingue catálogo e padrão aberto e separa formas de experimentar por ambiente. Para uma skill individual, mostre pedido real e resposta esperada. |
+| [sharkdp/bat](https://github.com/sharkdp/bat/blob/c3fe143626d09b6b276093dc34fc44c51b17a9a9/README.md) | 61.515 | Mostra realce de sintaxe e integração com Git com capturas sob as funções correspondentes. Oferece atalhos para uso, instalação e alternativas. |
+| [isaacs/inherits](https://github.com/isaacs/inherits/blob/b10941ca718ae3a01b4183fb4d044f055f109a74/README.md) | 354 | Abre com compatibilidade e comportamento em Node e navegador, em texto. A revisão contém zero imagens. A alta distribuição do pacote convive com uma apresentação simples. |
+
+O catálogo da Anthropic orienta pessoas; a skill específica usa instruções e testes para o agente. Ao documentar uma skill, demonstre o que acontece depois da instalação. Atribua as estrelas ao repositório completo. [Manual real da skill-creator](https://github.com/anthropics/skills/blob/e4bb5d960d87126ff3b3a8af1a104b7db67560ba/skills/skill-creator/SKILL.md)
+
+## Downloads do registro npm
+
+Janela fechada de 18 a 24/11/2026. Cada link consulta o intervalo exato.
+- [chalk](https://api.npmjs.org/downloads/point/2026-11-18:2026-11-24/chalk) — 659.359.436 downloads.
+- [prettier](https://api.npmjs.org/downloads/point/2026-11-18:2026-11-24/prettier) — 194.821.049 downloads.
+- [axios](https://api.npmjs.org/downloads/point/2026-11-18:2026-11-24/axios) — 148.586.362 downloads.
+- [vite](https://api.npmjs.org/downloads/point/2026-11-18:2026-11-24/vite) — 285.111.487 downloads.
+- [inherits](https://api.npmjs.org/downloads/point/2026-11-18:2026-11-24/inherits) — 308.746.709 downloads.
+
+O contador inclui requisições automatizadas. A amostra seleciona exemplos de grande volume e não estima classificação global entre pacotes, pessoas únicas ou conversão do README. O caso inherits combina 354 estrelas, 308.746.709 downloads semanais e nenhuma imagem. Estrelas e downloads medem comportamentos diferentes. [Contrato de downloads npm](https://github.com/npm/registry/blob/main/docs/download-counts.md) · [Limites de contagem](https://blog.npmjs.org/post/92574016600/numeric-precision-matters-how-npm-download-counts-work.html)
+
+## Como aplicar
+
+- Dê ao leitor uma decisão executável. Para biblioteca, mostre entrada e saída; para catálogo, comece pela escolha de um item; para skill, use um pedido e uma entrega reais. Confira comandos, versões e resultados no projeto de destino. [README na plataforma](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
+- Inclua arte quando o efeito for visível. Ofereça texto alternativo e legenda que expliquem o resultado. Mostre selos de licença, compilação, versão ou compatibilidade quando responderem a uma dúvida concreta e a fonte puder ser conferida. Links de apoio e patrocínio dependem da situação real do projeto. A imagem usada nas redes sociais tem configuração própria. [Prévia de compartilhamento](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/customizing-your-repositorys-social-media-preview)
+- Para descoberta no GitHub, redija uma descrição curta em About e escolha tópicos pertinentes. A busca padrão por repositórios consulta nome, descrição e tópicos. A consulta com `in:readme` alcança o texto do README. Use os termos que a pessoa realmente buscaria em frases naturais. [Buscar repositórios no GitHub](https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories) · [Configurar About](https://docs.github.com/en/account-and-profile/tutorials/using-your-github-profile-to-enhance-your-resume#update-the-repository-details) · [Classificar com tópicos](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
+- Para a Busca do Google, use título descritivo, texto útil, links claros e conteúdo principal também em texto. Para servir como link de apoio em AI Overviews ou AI Mode, a página precisa estar indexada e elegível a snippet. Não há exigência de arquivo especial de IA ou marcação dedicada, nem garantia de citação. Esta orientação cobre os produtos de Busca do Google. [Google Search e recursos de IA](https://developers.google.com/search/docs/appearance/ai-features) · [Guia de SEO do Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+
+O estudo de Prana e colegas anotou 4.226 seções de 393 READMEs. Ele sustenta pensar nas funções das seções; o efeito de um selo, banner ou abertura nas instalações e nas estrelas continua sem estimativa causal neste corpus. [Estudo de 393 READMEs, Prana et al.](https://ink.library.smu.edu.sg/sis_research/4360/)
