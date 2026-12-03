@@ -2,7 +2,7 @@
 
 **Como usar este arquivo:** é a base quantitativa da anatomia, do visual e da copy de um README. Abra a seção do bloco que está decidindo (primeira tela, ordem, imagens, selos, emojis, instalação, prova, README para agentes, antipadrões) e use o "N de 30" para calibrar a escolha. Os exemplos citados servem para estudar a decisão, nunca para copiar frases, identidade visual ou selos de terceiros. A seção 10 diz o que este estudo NÃO prova: só vencedores, todos do nicho de IA, nada aqui prova que o README causou o crescimento.
 
-**Material bruto do estudo** (não incluído neste pacote): seleção com método, fotos da primeira tela no computador e no celular e do README inteiro, contagens automáticas e 30 análises individuais. Este arquivo é a síntese desse material.
+**Material bruto do estudo** (fora da skill, guardado pelo mantenedor): seleção com método, fotos da primeira tela no computador e no celular e do README inteiro, contagens automáticas, 30 análises individuais. Para refazer o estudo em outra data, os programas estão em `ferramentas/` dessa pasta (fotografar-readmes.js e contar-elementos-dos-readmes.py).
 
 ---
 

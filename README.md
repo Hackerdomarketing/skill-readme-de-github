@@ -7,6 +7,7 @@
   <a href="https://code.claude.com/docs/en/skills"><img src="https://img.shields.io/badge/Claude%20Code-skill-C00000" alt="Claude Code skill"></a>
   <a href="references/estudo-readmes-virais-2026-12.md"><img src="https://img.shields.io/badge/built%20from-30%20viral%20READMEs-111111" alt="Built from a study of 30 viral READMEs"></a>
   <a href="#pt-br"><img src="https://img.shields.io/badge/lang-EN%20%7C%20PT--BR-111111" alt="English and Brazilian Portuguese"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111" alt="MIT license"></a>
 </p>
 
 <p align="center"><a href="#pt-br">Leia em português (Brasil)</a></p>
@@ -48,6 +49,10 @@ Windows or no Terminal? See [Install](#install).
 ![Real top of a README written with this skill, rendered the way GitHub shows it: a red and black cover, the title ELON — Decision Agent for Claude Code, four badges, the opening, the blind-test result of 11 of 16 against 7 of 16, and a copyable install line](docs/exemplo-readme-feito-pela-skill-en.jpg)
 
 *Real page written with this skill: the first screen of the README of an Elon Musk decision agent for Claude Code. The proof, the result and the install line all fit before the first scroll.*
+
+![Real comparison section of a README written with this skill, rendered on GitHub: a before-and-after image with the same request on both sides, Claude Code alone says “done”, Claude Code + Delta-11 is sealed before it ships, followed by a table of what only the project does](docs/exemplo-comparacao-delta-11-en.jpg)
+
+*Second real page: the comparison section of the [Formação Δ-11](https://github.com/Hackerdomarketing/Formacao-delta-11) README. Same request on both sides, the competitor named, and a ✅/❌ table right below the image.*
 
 ## What you need
 
@@ -129,6 +134,7 @@ Expected output: a `README.md` that starts in English and continues in Brazilian
 | `scripts/conferir_readme.py` | Checks that every local link and image in a README points to a file that exists |
 | `evals/evals.json` | Test cases used to check the skill after each change |
 | `README.md`, `docs/` | This page and its images |
+| `LICENSE` | The MIT license |
 
 ## What using it creates
 
@@ -148,9 +154,11 @@ It does not publish anything on GitHub unless you ask.
 
 **Can it fix just one part?** Yes. Ask for the part and it changes only that, keeping both languages aligned.
 
-## Credits
+## Credits and license
 
 Created by **Hackers do Marketing**.
+
+Released under the [MIT license](LICENSE): you can use, change and share it, including in commercial work, as long as the license notice stays with it.
 
 ---
 
@@ -163,6 +171,7 @@ Created by **Hackers do Marketing**.
   <a href="https://code.claude.com/docs/en/skills"><img src="https://img.shields.io/badge/Claude%20Code-skill-C00000" alt="Skill para o Claude Code"></a>
   <a href="references/estudo-readmes-virais-2026-12.md"><img src="https://img.shields.io/badge/feita%20a%20partir%20de-30%20READMEs%20virais-111111" alt="Feita a partir de um estudo de 30 READMEs virais"></a>
   <a href="#english"><img src="https://img.shields.io/badge/idiomas-EN%20%7C%20PT--BR-111111" alt="Inglês e português do Brasil"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-111111" alt="Licença MIT"></a>
 </p>
 
 <p align="center"><a href="#english">Read in English</a></p>
@@ -204,6 +213,10 @@ Windows ou sem Terminal? Veja a [Instalação](#instalação).
 ![Topo real de um README escrito com esta skill, do jeito que o GitHub mostra: capa vermelha e preta, o título ELON — Decision Agent para o Claude Code, quatro selos, a abertura, o resultado do teste cego de 11 de 16 contra 7 de 16 e a linha de instalação para copiar](docs/exemplo-readme-feito-pela-skill-pt.jpg)
 
 *Página real escrita com esta skill: a primeira tela do README de um agente de decisão do Elon Musk para o Claude Code. A prova, o resultado e a linha de instalação cabem antes da primeira rolagem.*
+
+![Seção real de comparação de um README escrito com esta skill, do jeito que o GitHub mostra: uma imagem de antes e depois com o mesmo pedido dos dois lados, Claude Code sozinho diz “pronto”, Claude Code + Delta-11 sai selado, seguida de uma tabela com o que só o projeto faz](docs/exemplo-comparacao-delta-11-pt.jpg)
+
+*Segunda página real: a seção de comparação do README da [Formação Δ-11](https://github.com/Hackerdomarketing/Formacao-delta-11). O mesmo pedido dos dois lados, o concorrente com nome e uma tabela de ✅/❌ logo abaixo da imagem.*
 
 ## O que você precisa
 
@@ -285,6 +298,7 @@ Resultado esperado: um `README.md` que começa em inglês e continua em portugu�
 | `scripts/conferir_readme.py` | Confere se cada link e imagem local de um README aponta para um arquivo que existe |
 | `evals/evals.json` | Casos de teste usados para conferir a skill a cada mudança |
 | `README.md`, `docs/` | Esta página e as imagens dela |
+| `LICENSE` | A licença MIT |
 
 ## O que o uso gera
 
@@ -304,6 +318,8 @@ Ela não publica nada no GitHub, a menos que você peça.
 
 **Consegue arrumar só uma parte?** Sim. Peça a parte e ela muda só aquilo, mantendo as duas línguas iguais.
 
-## Créditos
+## Créditos e licença
 
 Criada por **Hackers do Marketing**.
+
+Publicada sob a [licença MIT](LICENSE): você pode usar, alterar e compartilhar, inclusive em trabalho comercial, desde que o aviso da licença vá junto.
